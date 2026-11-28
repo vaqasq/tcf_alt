@@ -14,11 +14,11 @@ module:
     - path: github.com/adityatelange/hugo-PaperMod
 
 params:
+  comments: true
   homeInfoParams:
     Title: welcome to the better tcf
     Content: search by class code or tags in the search and tag tabs, or learn more in the about tab.
   remark42:
-    comments: true
     host: "https://comments.tcf.vaqas.dev"
     site: "tcf.vaqas.dev"
 
