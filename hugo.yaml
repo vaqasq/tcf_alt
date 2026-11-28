@@ -2,14 +2,36 @@ baseURL: https://tcf.vaqas.dev/
 locale: en-us
 title: better tcf
 
+enableInlineShortcodes: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+enableEmoji: true
+pygmentsUseClasses: true
+
 module:
   imports:
     - path: github.com/adityatelange/hugo-PaperMod
+
+params:
+  homeInfoParams:
+    Title: welcome to the better tcf
+    Content: search by class code or tags in the search and tag tabs, or learn more in the about tab.
+
 outputs:
   home:
     - HTML
     - RSS
     - JSON
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 0
+    keys: ["title", "permalink", "summary", "content"]
+
 languages:
   en:
     label: "English"

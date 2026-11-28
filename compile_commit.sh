@@ -5,6 +5,7 @@ if [ $# -ne 1 ]; then
     exit 1
 fi
 
+rm -rf public # so you can rebuild the posts
 hugo
 git add .
 git commit -m "$1"

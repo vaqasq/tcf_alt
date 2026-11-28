@@ -5,7 +5,7 @@ description: "A tcf alternative for student comments"
 
 ### why?
 - no intrusion of privacy: No ban on adblockers, no tracking, and anonymous comments (no account required)
-- no swe bloat (no aws, javascript, terraform, etc. it's so bloated lol)
+- no swe bloat (no aws, terraform, etc. it's so bloated lol)
 - no ads
 - no constant donations requests 
 - no random links that also don't work 
