@@ -2,16 +2,16 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>SEAS on better tcf</title>
-    <link>http://localhost:1313/tags/seas/</link>
+    <link>https://tcf.vaqas.dev/tags/seas/</link>
     <description>Recent content in SEAS on better tcf</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <atom:link href="http://localhost:1313/tags/seas/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://tcf.vaqas.dev/tags/seas/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>CS 2100</title>
-      <link>http://localhost:1313/posts/cs2100/</link>
+      <link>https://tcf.vaqas.dev/posts/cs2100/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/cs2100/</guid>
+      <guid>https://tcf.vaqas.dev/posts/cs2100/</guid>
       <description>Data Structures and Algorithms 1</description>
     </item>
   </channel>
