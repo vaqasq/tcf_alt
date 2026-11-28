@@ -8,6 +8,13 @@
     <language>en-us</language>
     <atom:link href="https://tcf.vaqas.dev/tags/seas/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>CS 1010</title>
+      <link>https://tcf.vaqas.dev/posts/cs1010/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://tcf.vaqas.dev/posts/cs1010/</guid>
+      <description>Introduction to Information Technology</description>
+    </item>
+    <item>
       <title>CS 2100</title>
       <link>https://tcf.vaqas.dev/posts/cs2100/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
