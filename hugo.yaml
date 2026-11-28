@@ -21,6 +21,11 @@ params:
   remark42:
     host: "https://comments.tcf.vaqas.dev"
     site: "tcf.vaqas.dev"
+  assets:
+    favicon: "assets/favicon.ico"
+    favicon16x16: "assets/favicon.ico" 
+    favicon32x32: "assets/favicon.ico" 
+
 
 outputs:
   home:
