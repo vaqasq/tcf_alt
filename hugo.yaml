@@ -18,8 +18,9 @@ params:
     Title: welcome to the better tcf
     Content: search by class code or tags in the search and tag tabs, or learn more in the about tab.
   remark42:
-      host: "https://comments.tcf.vaqas.dev"
-      site: "tcf.vaqas.dev"
+    comments: true
+    host: "https://comments.tcf.vaqas.dev"
+    site: "tcf.vaqas.dev"
 
 outputs:
   home:
