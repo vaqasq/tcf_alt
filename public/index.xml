@@ -7,5 +7,12 @@
     <generator>Hugo</generator>
     <language>en-us</language>
     <atom:link href="https://tcf.vaqas.dev/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About</title>
+      <link>https://tcf.vaqas.dev/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://tcf.vaqas.dev/about/</guid>
+      <description>A tcf alternative for student comments</description>
+    </item>
   </channel>
 </rss>
