@@ -1,4 +1,4 @@
-baseURL: https://thecourseforum.org
+baseURL: https://tcf.vaqas.dev/
 locale: en-us
 title: better tcf
 
@@ -18,8 +18,8 @@ params:
     Title: welcome to the better tcf
     Content: search by class code or tags in the search and tag tabs, or learn more in the about tab.
   remark42:
-      host: "https://comments.thecourseforum.org"
-      site: "thecourseforum.org"
+      host: "https://comments.tcf.vaqas.dev"
+      site: "tcf.vaqas.dev"
 
 outputs:
   home:
