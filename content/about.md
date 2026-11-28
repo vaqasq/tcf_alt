@@ -10,9 +10,6 @@ description: "A tcf alternative for student comments"
 - no constant donation requests 
 - no random links that also don't work 
 - no future anduril employees
-- no vibe-coding
-- no student activities fee
-- only 1 stinky cs major involved
 
 ### (almost) everything not offered here is available on sis, stellic, and or ira
 - schedule builder
