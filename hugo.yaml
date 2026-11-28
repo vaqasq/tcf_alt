@@ -10,9 +10,9 @@ outputs:
     - HTML
     - RSS
     - JSON
-  languages:
-    en:
-      languageName: "English"
+languages:
+  en:
+    languageName: "English"
     weight: 1
     taxonomies:
       category: categories
@@ -29,5 +29,5 @@ outputs:
         - name: Tags
           url: tags/
           weight: 3
-        - name: Github
-          url: https://github.com/vaqasq/tcf_alt
+        - name: "Github"
+          url: "https://github.com/vaqasq/tcf_alt"
