@@ -5,6 +5,8 @@ if [ $# -ne 1 ]; then
     exit 1
 fi
 
+rm -rf public
+hugo
 git add .
 git commit -m "$1"
 git push
