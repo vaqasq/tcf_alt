@@ -1,4 +1,4 @@
 ---
-title: SPAN 2010P
-description: Placement Credit for SPAN 2010
+title: "SPAN 2010P"
+description: "Placement Credit for SPAN 2010"
 ---

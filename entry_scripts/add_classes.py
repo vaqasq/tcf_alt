@@ -13,16 +13,12 @@ for line in src.read_text().splitlines():
     code = code.strip()
     description = description.strip()
 
-    # ASTR 1210 -> ASTR1210.md
     filename = code.replace(" ", "") + ".md"
     path = out_dir / filename
 
-    if path.exists():
-        continue
-
     path.write_text(f"""---
-title: {code}
-description: {description}
+title: "{code}"
+description: "{description}"
 ---
 """)
-    print(f"created {path}")
+    print(f"wrote {path}")

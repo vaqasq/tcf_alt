@@ -1,4 +1,4 @@
 ---
-title: FREN 116
-description: Intensive Introductory French
+title: "FREN 116"
+description: "Intensive Introductory French"
 ---

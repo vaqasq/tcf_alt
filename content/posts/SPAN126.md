@@ -1,4 +1,4 @@
 ---
-title: SPAN 126
-description: Intensive Introductory Spanish
+title: "SPAN 126"
+description: "Intensive Introductory Spanish"
 ---
