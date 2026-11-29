@@ -24,7 +24,7 @@ Hugo SSG (Papermod theme) + Remark42 (docker container) for anon comments behind
 
 ### leave requests at the bottom comment section
 
-Adding an entire infrastructure is overkill at the moment. I plan to add a base of classes that cover the majority of students, and the rest can come as reqested, like specific classes or clubs.
+Adding an entire infrastructure that automatically pings the SIS api is overkill at the moment. I have added a base of classes that cover the majority of students, and the rest can come as reqested, like adding the classes of an entire department, specific classes, or clubs. This is quite easy as I just use a basic python script to scrap a .txt file.
 
 ### usage policy
 
