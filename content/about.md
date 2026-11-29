@@ -22,7 +22,7 @@ Other features, like club comments, are very easy to add later.
 
 Hugo SSG (Papermod theme) + Remark42 (docker container) for anon comments behind a Caddy webserver hosted on a cheap vps.
 
-#### leave requests at the bottom comment section
+### leave requests at the bottom comment section
 
 Adding an entire infrastructure is overkill at the moment. I plan to add a base of classes that cover the majority of students, and the rest can come as reqested, like specific classes or clubs.
 
