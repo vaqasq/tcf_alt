@@ -16,8 +16,8 @@ module:
 params:
   comments: true
   homeInfoParams:
-    Title: Welcome to the org, the better tCF for truly anonymous course forums
-    Content: search by class code or tags in the search and tag tabs, or learn more in the about tab.
+    Title: Welcome to the org, anonymous course forums for uva.
+    Content: Search by class code in the search tab or learn more in the about tab.
   remark42:
     host: "https://comments.thecourseforum.org"
     site: "thecourseforum.org"
