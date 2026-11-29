@@ -9,6 +9,7 @@ description: "A tcf alternative for student comments"
 - no ads
 - no constant donation requests 
 - no future anduril employees
+- no vibe-coders
 
 ### (almost) everything not offered here is available on sis, stellic, and or ira
 - schedule builder
