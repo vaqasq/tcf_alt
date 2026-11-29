@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Tags on better tcf</title>
-    <link>https://tcf.vaqas.dev/tags/</link>
-    <description>Recent content in Tags on better tcf</description>
+    <title>Tags on the org</title>
+    <link>https://thecourseforum.org/tags/</link>
+    <description>Recent content in Tags on the org</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <atom:link href="https://tcf.vaqas.dev/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://thecourseforum.org/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>CS</title>
-      <link>https://tcf.vaqas.dev/tags/cs/</link>
+      <link>https://thecourseforum.org/tags/cs/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://tcf.vaqas.dev/tags/cs/</guid>
+      <guid>https://thecourseforum.org/tags/cs/</guid>
       <description></description>
     </item>
     <item>
       <title>SEAS</title>
-      <link>https://tcf.vaqas.dev/tags/seas/</link>
+      <link>https://thecourseforum.org/tags/seas/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://tcf.vaqas.dev/tags/seas/</guid>
+      <guid>https://thecourseforum.org/tags/seas/</guid>
       <description></description>
     </item>
   </channel>

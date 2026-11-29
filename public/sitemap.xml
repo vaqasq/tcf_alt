@@ -2,26 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://tcf.vaqas.dev/about/</loc>
+    <loc>https://thecourseforum.org/about/</loc>
   </url><url>
-    <loc>https://tcf.vaqas.dev/</loc>
+    <loc>https://thecourseforum.org/categories/</loc>
   </url><url>
-    <loc>https://tcf.vaqas.dev/categories/</loc>
+    <loc>https://thecourseforum.org/tags/cs/</loc>
   </url><url>
-    <loc>https://tcf.vaqas.dev/tags/cs/</loc>
+    <loc>https://thecourseforum.org/posts/cs1010/</loc>
   </url><url>
-    <loc>https://tcf.vaqas.dev/posts/cs1010/</loc>
+    <loc>https://thecourseforum.org/posts/cs2100/</loc>
   </url><url>
-    <loc>https://tcf.vaqas.dev/posts/cs2100/</loc>
+    <loc>https://thecourseforum.org/posts/</loc>
   </url><url>
-    <loc>https://tcf.vaqas.dev/posts/</loc>
+    <loc>https://thecourseforum.org/search/</loc>
   </url><url>
-    <loc>https://tcf.vaqas.dev/search/</loc>
+    <loc>https://thecourseforum.org/tags/seas/</loc>
   </url><url>
-    <loc>https://tcf.vaqas.dev/tags/seas/</loc>
+    <loc>https://thecourseforum.org/series/</loc>
   </url><url>
-    <loc>https://tcf.vaqas.dev/series/</loc>
+    <loc>https://thecourseforum.org/tags/</loc>
   </url><url>
-    <loc>https://tcf.vaqas.dev/tags/</loc>
+    <loc>https://thecourseforum.org/</loc>
   </url>
 </urlset>

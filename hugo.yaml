@@ -1,6 +1,6 @@
-baseURL: https://tcf.vaqas.dev/
+baseURL: https://thecourseforum.org/
 locale: en-us
-title: better tcf
+title: the org
 
 enableInlineShortcodes: true
 buildDrafts: false
@@ -19,8 +19,8 @@ params:
     Title: welcome to the better tcf
     Content: search by class code or tags in the search and tag tabs, or learn more in the about tab.
   remark42:
-    host: "https://comments.tcf.vaqas.dev"
-    site: "tcf.vaqas.dev"
+    host: "https://comments.thecourseforum.org"
+    site: "thecourseforum.org"
   assets:
     favicon: "assets/favicon.ico"
     favicon16x16: "assets/favicon.ico" 

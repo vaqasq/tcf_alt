@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>better tcf</title>
-    <link>https://tcf.vaqas.dev/</link>
-    <description>Recent content on better tcf</description>
+    <title>the org</title>
+    <link>https://thecourseforum.org/</link>
+    <description>Recent content on the org</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <atom:link href="https://tcf.vaqas.dev/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://thecourseforum.org/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>About</title>
-      <link>https://tcf.vaqas.dev/about/</link>
+      <link>https://thecourseforum.org/about/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://tcf.vaqas.dev/about/</guid>
+      <guid>https://thecourseforum.org/about/</guid>
       <description>A tcf alternative for student comments</description>
     </item>
     <item>
       <title>CS 1010</title>
-      <link>https://tcf.vaqas.dev/posts/cs1010/</link>
+      <link>https://thecourseforum.org/posts/cs1010/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://tcf.vaqas.dev/posts/cs1010/</guid>
+      <guid>https://thecourseforum.org/posts/cs1010/</guid>
       <description>Introduction to Information Technology</description>
     </item>
     <item>
       <title>CS 2100</title>
-      <link>https://tcf.vaqas.dev/posts/cs2100/</link>
+      <link>https://thecourseforum.org/posts/cs2100/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://tcf.vaqas.dev/posts/cs2100/</guid>
+      <guid>https://thecourseforum.org/posts/cs2100/</guid>
       <description>Data Structures and Algorithms 1</description>
     </item>
   </channel>
