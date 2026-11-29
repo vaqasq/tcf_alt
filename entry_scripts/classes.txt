@@ -885,3 +885,74 @@ PLAN 3454 - Introduction to the Real Estate Development Process
 PLAN 3500 - Special Topics in Planning
 PLAN 3810 - Climate Justice in Cities
 PLAN 3811 - Gender & Built Environment
+ACCT 2010 - Introductory Accounting I
+ACCT 2020 - Introductory Accounting II
+ACCT 3010 - Introductory Financial Accounting
+ACCT 3020 - Introductory Managerial Accounting
+ACCT 3110 - Intermediate Accounting I
+ACCT 3120 - Intermediate Accounting II
+ACCT 3140 - Cost Accounting
+ACCT 4450 - Federal Taxation I
+ACCT 4700 - Federal Accounting
+CGBM 3559 - Topics for General Business Minor
+COMM 1559 - New Course in Commerce
+COMM 1800 - Foundations of Commerce
+COMM 2000 - Business Skills in Today’s Workplace
+COMM 2001 - Foundations of Financial Accounting
+COMM 2002 - Foundations of Finance
+COMM 2003 - Foundations of Information Systems
+COMM 2004 - Foundations of Quantitative Analysis for Business Decision-Making
+COMM 2005 - Foundations of Management Communication
+COMM 2006 - Foundations of Managerial Decision Making
+COMM 2559 - New Course in Commerce
+COMM 2730 - Personal Finance
+COMM 3001 - Integrated Core: Accounting
+COMM 3002 - Integrated Core: Finance
+COMM 3003 - Integrated Core: Information Technology
+COMM 3004 - Integrated Core: Marketing Principles
+COMM 3005 - Integrated Core: Management Communication
+COMM 3006 - Integrated Core: Strategic Management
+COMM 3007 - Integrated Core: Organizational Behavior
+COMM 3010 - Strategy and Systems
+COMM 3020 - Behavioral Issues in Marketing and Management
+COMM 3030 - Quantitative and Financial Analysis
+COMM 3050 - Managerial Decision Making
+COMM 3330 - Marketing Research & Analytic Techniques
+COMM 3528 - Study Abroad: Global Commerce in Context
+COMM 3559 - New Course in Commerce
+COMM 3710 - Intermediate Investments
+COMM 4251 - Inventing the Future
+COMM 4260 - Foundations of Machine Learning and AI with Low-Code Technologies
+COMM 4293 - GCI: IT Project Practicum in Argentina
+COMM 4310 - Global Marketing
+COMM 4350 - Customer Analytics & Brand Strategy
+COMM 4380 - Consumer Behavior and Marketing Strategy
+COMM 4510 - Topics in Accounting
+COMM 4519 - Global Commerce Immersion: Topics in Accounting
+COMM 4520 - Topics in Information Technology
+COMM 4529 - Global Commerce Immersion: Topics in Information Technology
+COMM 4535 - Topics in Marketing
+COMM 4539 - Global Commerce Immersion: Topics in Marketing
+COMM 4559 - New Course in Commerce
+COMM 4560 - Topics in Management
+COMM 4562 - Topics in Organizational Behavior
+COMM 4569 - Global Commerce Immersion: Topics in Management
+COMM 4570 - Topics in Finance
+COMM 4579 - Global Commerce Immersion: Topics in Finance
+COMM 4589 - Global Commerce Immersion: General Topics
+COMM 4680 - Entrepreneurship
+COMM 4690 - Global Management
+COMM 4710 - Intermediate Investments
+COMM 4720 - Advanced Corporate Finance: Valuation and Restructuring
+COMM 4741 - Foundations of Global Commerce
+COMM 4760 - Private Equity
+COMM 4790 - Fundamentals of Real Estate Analysis
+COMM 4791 - Real Estate Investment Analysis
+COMM 4792 - Commercial Real Estate Seminar:Advanced Issues and Fieldwork
+COMM 4821 - Foundations of Sustainable Commerce
+COMM 4831 - Cultivating Wisdom and Well-Being for Personal & Executive Growth
+COMM 4839 - Global Commerce Scholar Thesis Development
+COMM 4840 - Global Commerce Scholar Thesis Proposal
+COMM 4841 - Global Commerce Scholar Thesis
+COMM 4993 - Independent Study in Commerce
+

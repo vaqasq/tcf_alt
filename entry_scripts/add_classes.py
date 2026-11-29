@@ -16,9 +16,12 @@ for line in src.read_text().splitlines():
     filename = code.replace(" ", "") + ".md"
     path = out_dir / filename
 
+    if path.exists():
+        continue
+
     path.write_text(f"""---
 title: "{code}"
 description: "{description}"
 ---
 """)
-    print(f"wrote {path}")
+    print(f"created {path}")

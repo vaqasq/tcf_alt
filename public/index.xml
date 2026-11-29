@@ -15,6 +15,69 @@
       <description>A tcf alternative for student comments</description>
     </item>
     <item>
+      <title>ACCT 2010</title>
+      <link>https://thecourseforum.org/posts/acct2010/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/acct2010/</guid>
+      <description>Introductory Accounting I</description>
+    </item>
+    <item>
+      <title>ACCT 2020</title>
+      <link>https://thecourseforum.org/posts/acct2020/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/acct2020/</guid>
+      <description>Introductory Accounting II</description>
+    </item>
+    <item>
+      <title>ACCT 3010</title>
+      <link>https://thecourseforum.org/posts/acct3010/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/acct3010/</guid>
+      <description>Introductory Financial Accounting</description>
+    </item>
+    <item>
+      <title>ACCT 3020</title>
+      <link>https://thecourseforum.org/posts/acct3020/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/acct3020/</guid>
+      <description>Introductory Managerial Accounting</description>
+    </item>
+    <item>
+      <title>ACCT 3110</title>
+      <link>https://thecourseforum.org/posts/acct3110/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/acct3110/</guid>
+      <description>Intermediate Accounting I</description>
+    </item>
+    <item>
+      <title>ACCT 3120</title>
+      <link>https://thecourseforum.org/posts/acct3120/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/acct3120/</guid>
+      <description>Intermediate Accounting II</description>
+    </item>
+    <item>
+      <title>ACCT 3140</title>
+      <link>https://thecourseforum.org/posts/acct3140/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/acct3140/</guid>
+      <description>Cost Accounting</description>
+    </item>
+    <item>
+      <title>ACCT 4450</title>
+      <link>https://thecourseforum.org/posts/acct4450/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/acct4450/</guid>
+      <description>Federal Taxation I</description>
+    </item>
+    <item>
+      <title>ACCT 4700</title>
+      <link>https://thecourseforum.org/posts/acct4700/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/acct4700/</guid>
+      <description>Federal Accounting</description>
+    </item>
+    <item>
       <title>APMA 1000</title>
       <link>https://thecourseforum.org/posts/apma1000/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -1030,6 +1093,13 @@
       <description>Water for the World</description>
     </item>
     <item>
+      <title>CGBM 3559</title>
+      <link>https://thecourseforum.org/posts/cgbm3559/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/cgbm3559/</guid>
+      <description>Topics for General Business Minor</description>
+    </item>
+    <item>
       <title>CHE 1501</title>
       <link>https://thecourseforum.org/posts/che1501/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -1413,6 +1483,426 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://thecourseforum.org/posts/chem3410/</guid>
       <description>Physical Chemistry - Quantum Theory</description>
+    </item>
+    <item>
+      <title>COMM 1559</title>
+      <link>https://thecourseforum.org/posts/comm1559/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm1559/</guid>
+      <description>New Course in Commerce</description>
+    </item>
+    <item>
+      <title>COMM 1800</title>
+      <link>https://thecourseforum.org/posts/comm1800/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm1800/</guid>
+      <description>Foundations of Commerce</description>
+    </item>
+    <item>
+      <title>COMM 2000</title>
+      <link>https://thecourseforum.org/posts/comm2000/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm2000/</guid>
+      <description>Business Skills in Today’s Workplace</description>
+    </item>
+    <item>
+      <title>COMM 2001</title>
+      <link>https://thecourseforum.org/posts/comm2001/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm2001/</guid>
+      <description>Foundations of Financial Accounting</description>
+    </item>
+    <item>
+      <title>COMM 2002</title>
+      <link>https://thecourseforum.org/posts/comm2002/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm2002/</guid>
+      <description>Foundations of Finance</description>
+    </item>
+    <item>
+      <title>COMM 2003</title>
+      <link>https://thecourseforum.org/posts/comm2003/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm2003/</guid>
+      <description>Foundations of Information Systems</description>
+    </item>
+    <item>
+      <title>COMM 2004</title>
+      <link>https://thecourseforum.org/posts/comm2004/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm2004/</guid>
+      <description>Foundations of Quantitative Analysis for Business Decision-Making</description>
+    </item>
+    <item>
+      <title>COMM 2005</title>
+      <link>https://thecourseforum.org/posts/comm2005/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm2005/</guid>
+      <description>Foundations of Management Communication</description>
+    </item>
+    <item>
+      <title>COMM 2006</title>
+      <link>https://thecourseforum.org/posts/comm2006/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm2006/</guid>
+      <description>Foundations of Managerial Decision Making</description>
+    </item>
+    <item>
+      <title>COMM 2559</title>
+      <link>https://thecourseforum.org/posts/comm2559/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm2559/</guid>
+      <description>New Course in Commerce</description>
+    </item>
+    <item>
+      <title>COMM 2730</title>
+      <link>https://thecourseforum.org/posts/comm2730/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm2730/</guid>
+      <description>Personal Finance</description>
+    </item>
+    <item>
+      <title>COMM 3001</title>
+      <link>https://thecourseforum.org/posts/comm3001/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm3001/</guid>
+      <description>Integrated Core: Accounting</description>
+    </item>
+    <item>
+      <title>COMM 3002</title>
+      <link>https://thecourseforum.org/posts/comm3002/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm3002/</guid>
+      <description>Integrated Core: Finance</description>
+    </item>
+    <item>
+      <title>COMM 3003</title>
+      <link>https://thecourseforum.org/posts/comm3003/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm3003/</guid>
+      <description>Integrated Core: Information Technology</description>
+    </item>
+    <item>
+      <title>COMM 3004</title>
+      <link>https://thecourseforum.org/posts/comm3004/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm3004/</guid>
+      <description>Integrated Core: Marketing Principles</description>
+    </item>
+    <item>
+      <title>COMM 3005</title>
+      <link>https://thecourseforum.org/posts/comm3005/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm3005/</guid>
+      <description>Integrated Core: Management Communication</description>
+    </item>
+    <item>
+      <title>COMM 3006</title>
+      <link>https://thecourseforum.org/posts/comm3006/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm3006/</guid>
+      <description>Integrated Core: Strategic Management</description>
+    </item>
+    <item>
+      <title>COMM 3007</title>
+      <link>https://thecourseforum.org/posts/comm3007/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm3007/</guid>
+      <description>Integrated Core: Organizational Behavior</description>
+    </item>
+    <item>
+      <title>COMM 3010</title>
+      <link>https://thecourseforum.org/posts/comm3010/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm3010/</guid>
+      <description>Strategy and Systems</description>
+    </item>
+    <item>
+      <title>COMM 3020</title>
+      <link>https://thecourseforum.org/posts/comm3020/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm3020/</guid>
+      <description>Behavioral Issues in Marketing and Management</description>
+    </item>
+    <item>
+      <title>COMM 3030</title>
+      <link>https://thecourseforum.org/posts/comm3030/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm3030/</guid>
+      <description>Quantitative and Financial Analysis</description>
+    </item>
+    <item>
+      <title>COMM 3050</title>
+      <link>https://thecourseforum.org/posts/comm3050/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm3050/</guid>
+      <description>Managerial Decision Making</description>
+    </item>
+    <item>
+      <title>COMM 3330</title>
+      <link>https://thecourseforum.org/posts/comm3330/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm3330/</guid>
+      <description>Marketing Research &amp;amp; Analytic Techniques</description>
+    </item>
+    <item>
+      <title>COMM 3528</title>
+      <link>https://thecourseforum.org/posts/comm3528/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm3528/</guid>
+      <description>Study Abroad: Global Commerce in Context</description>
+    </item>
+    <item>
+      <title>COMM 3559</title>
+      <link>https://thecourseforum.org/posts/comm3559/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm3559/</guid>
+      <description>New Course in Commerce</description>
+    </item>
+    <item>
+      <title>COMM 3710</title>
+      <link>https://thecourseforum.org/posts/comm3710/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm3710/</guid>
+      <description>Intermediate Investments</description>
+    </item>
+    <item>
+      <title>COMM 4251</title>
+      <link>https://thecourseforum.org/posts/comm4251/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4251/</guid>
+      <description>Inventing the Future</description>
+    </item>
+    <item>
+      <title>COMM 4260</title>
+      <link>https://thecourseforum.org/posts/comm4260/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4260/</guid>
+      <description>Foundations of Machine Learning and AI with Low-Code Technologies</description>
+    </item>
+    <item>
+      <title>COMM 4293</title>
+      <link>https://thecourseforum.org/posts/comm4293/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4293/</guid>
+      <description>GCI: IT Project Practicum in Argentina</description>
+    </item>
+    <item>
+      <title>COMM 4310</title>
+      <link>https://thecourseforum.org/posts/comm4310/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4310/</guid>
+      <description>Global Marketing</description>
+    </item>
+    <item>
+      <title>COMM 4350</title>
+      <link>https://thecourseforum.org/posts/comm4350/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4350/</guid>
+      <description>Customer Analytics &amp;amp; Brand Strategy</description>
+    </item>
+    <item>
+      <title>COMM 4380</title>
+      <link>https://thecourseforum.org/posts/comm4380/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4380/</guid>
+      <description>Consumer Behavior and Marketing Strategy</description>
+    </item>
+    <item>
+      <title>COMM 4510</title>
+      <link>https://thecourseforum.org/posts/comm4510/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4510/</guid>
+      <description>Topics in Accounting</description>
+    </item>
+    <item>
+      <title>COMM 4519</title>
+      <link>https://thecourseforum.org/posts/comm4519/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4519/</guid>
+      <description>Global Commerce Immersion: Topics in Accounting</description>
+    </item>
+    <item>
+      <title>COMM 4520</title>
+      <link>https://thecourseforum.org/posts/comm4520/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4520/</guid>
+      <description>Topics in Information Technology</description>
+    </item>
+    <item>
+      <title>COMM 4529</title>
+      <link>https://thecourseforum.org/posts/comm4529/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4529/</guid>
+      <description>Global Commerce Immersion: Topics in Information Technology</description>
+    </item>
+    <item>
+      <title>COMM 4535</title>
+      <link>https://thecourseforum.org/posts/comm4535/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4535/</guid>
+      <description>Topics in Marketing</description>
+    </item>
+    <item>
+      <title>COMM 4539</title>
+      <link>https://thecourseforum.org/posts/comm4539/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4539/</guid>
+      <description>Global Commerce Immersion: Topics in Marketing</description>
+    </item>
+    <item>
+      <title>COMM 4559</title>
+      <link>https://thecourseforum.org/posts/comm4559/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4559/</guid>
+      <description>New Course in Commerce</description>
+    </item>
+    <item>
+      <title>COMM 4560</title>
+      <link>https://thecourseforum.org/posts/comm4560/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4560/</guid>
+      <description>Topics in Management</description>
+    </item>
+    <item>
+      <title>COMM 4562</title>
+      <link>https://thecourseforum.org/posts/comm4562/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4562/</guid>
+      <description>Topics in Organizational Behavior</description>
+    </item>
+    <item>
+      <title>COMM 4569</title>
+      <link>https://thecourseforum.org/posts/comm4569/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4569/</guid>
+      <description>Global Commerce Immersion: Topics in Management</description>
+    </item>
+    <item>
+      <title>COMM 4570</title>
+      <link>https://thecourseforum.org/posts/comm4570/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4570/</guid>
+      <description>Topics in Finance</description>
+    </item>
+    <item>
+      <title>COMM 4579</title>
+      <link>https://thecourseforum.org/posts/comm4579/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4579/</guid>
+      <description>Global Commerce Immersion: Topics in Finance</description>
+    </item>
+    <item>
+      <title>COMM 4589</title>
+      <link>https://thecourseforum.org/posts/comm4589/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4589/</guid>
+      <description>Global Commerce Immersion: General Topics</description>
+    </item>
+    <item>
+      <title>COMM 4680</title>
+      <link>https://thecourseforum.org/posts/comm4680/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4680/</guid>
+      <description>Entrepreneurship</description>
+    </item>
+    <item>
+      <title>COMM 4690</title>
+      <link>https://thecourseforum.org/posts/comm4690/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4690/</guid>
+      <description>Global Management</description>
+    </item>
+    <item>
+      <title>COMM 4710</title>
+      <link>https://thecourseforum.org/posts/comm4710/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4710/</guid>
+      <description>Intermediate Investments</description>
+    </item>
+    <item>
+      <title>COMM 4720</title>
+      <link>https://thecourseforum.org/posts/comm4720/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4720/</guid>
+      <description>Advanced Corporate Finance: Valuation and Restructuring</description>
+    </item>
+    <item>
+      <title>COMM 4741</title>
+      <link>https://thecourseforum.org/posts/comm4741/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4741/</guid>
+      <description>Foundations of Global Commerce</description>
+    </item>
+    <item>
+      <title>COMM 4760</title>
+      <link>https://thecourseforum.org/posts/comm4760/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4760/</guid>
+      <description>Private Equity</description>
+    </item>
+    <item>
+      <title>COMM 4790</title>
+      <link>https://thecourseforum.org/posts/comm4790/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4790/</guid>
+      <description>Fundamentals of Real Estate Analysis</description>
+    </item>
+    <item>
+      <title>COMM 4791</title>
+      <link>https://thecourseforum.org/posts/comm4791/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4791/</guid>
+      <description>Real Estate Investment Analysis</description>
+    </item>
+    <item>
+      <title>COMM 4792</title>
+      <link>https://thecourseforum.org/posts/comm4792/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4792/</guid>
+      <description>Commercial Real Estate Seminar:Advanced Issues and Fieldwork</description>
+    </item>
+    <item>
+      <title>COMM 4821</title>
+      <link>https://thecourseforum.org/posts/comm4821/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4821/</guid>
+      <description>Foundations of Sustainable Commerce</description>
+    </item>
+    <item>
+      <title>COMM 4831</title>
+      <link>https://thecourseforum.org/posts/comm4831/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4831/</guid>
+      <description>Cultivating Wisdom and Well-Being for Personal &amp;amp; Executive Growth</description>
+    </item>
+    <item>
+      <title>COMM 4839</title>
+      <link>https://thecourseforum.org/posts/comm4839/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4839/</guid>
+      <description>Global Commerce Scholar Thesis Development</description>
+    </item>
+    <item>
+      <title>COMM 4840</title>
+      <link>https://thecourseforum.org/posts/comm4840/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4840/</guid>
+      <description>Global Commerce Scholar Thesis Proposal</description>
+    </item>
+    <item>
+      <title>COMM 4841</title>
+      <link>https://thecourseforum.org/posts/comm4841/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4841/</guid>
+      <description>Global Commerce Scholar Thesis</description>
+    </item>
+    <item>
+      <title>COMM 4993</title>
+      <link>https://thecourseforum.org/posts/comm4993/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://thecourseforum.org/posts/comm4993/</guid>
+      <description>Independent Study in Commerce</description>
     </item>
     <item>
       <title>CS 1010</title>
