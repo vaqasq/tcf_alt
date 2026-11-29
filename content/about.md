@@ -6,7 +6,7 @@ description: "A tcf alternative for student comments"
 ### why?
 - no intrusion of privacy: No ban on adblockers, no tracking, and anonymous comments (no account required)
 - no software bloat (no aws, hashicorp slop, etc.) that makes it cost $6.70/day???
-- no ads
+- no ads that completely restrict your access if you have a blocker.
 - no constant donation requests 
 - no future (or current) anduril employees
 - no vibe-coders
