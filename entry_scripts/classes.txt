@@ -1,0 +1,887 @@
+ASTR 1210 - Introduction to the Sky and Solar System
+ASTR 1220 - Introduction to Stars, Galaxies, and the Universe
+ASTR 1230 - Introduction to Astronomical Observation
+ASTR 1234 - Imaging and Imagining the Southern Sky
+ASTR 1250 - Alien Worlds
+ASTR 1270 - Unsolved Mysteries in the Universe
+ASTR 1280 - The Origins of Almost Everything
+ASTR 1290 - Black Holes
+ASTR 1210 - Introduction to the Sky and Solar System
+ASTR 1220 - Introduction to Stars, Galaxies, and the Universe
+ASTR 1230 - Introduction to Astronomical Observation
+ASTR 1234 - Imaging and Imagining the Southern Sky
+ASTR 1250 - Alien Worlds
+ASTR 1270 - Unsolved Mysteries in the Universe
+ASTR 1280 - The Origins of Almost Everything
+APMA 1000 - Preparation for Engineering Mathematics
+APMA 1001 - Calculus Placeholder
+APMA 1090 - Single Variable Calculus I
+APMA 1110 - Single Variable Calculus II
+APMA 1501 - Special Topics in Applied Mathematics
+APMA 2100 - Applied Mathematics in R and MATLAB
+APMA 2120 - Multivariable Calculus
+APMA 2130 - Ordinary Differential Equations
+APMA 2501 - Special Topics in Applied Mathematics
+APMA 3080 - Linear Algebra
+APMA 3100 - Probability
+APMA 3110 - Applied Statistics and Probability
+APMA 3120 - Statistics
+APMA 3140 - Applied Partial Differential Equations
+APMA 3150 - From Data to Knowledge
+BIOL 1040 - The DNA Revolution in Science and Society
+BIOL 1559 - New Course in Biology
+BIOL 2100 - Introduction to Biology with Laboratory: Cell Biology & Genetics
+BIOL 2200 - Introduction to Biology w/Laboratory: Organismal & Evolutionary Biology
+BIOL 2559 - New Course in Biology
+BIOL 3000 - Cell Biology
+BIOL 3010 - Genetics and Molecular Biology
+BIOL 3020 - Evolution and Ecology
+BIOL 3030 - Biochemistry
+BIOL 3040 - Developmental and Regenerative Biology
+BIOL 3050 - Introduction to Neurobiology
+BIOL 3090 - Our World of Infectious Disease
+BIOL 3180 - Introduction to Plants and Society
+BIOL 3230 - Animal Physiology
+BIOL 3240 - Introduction to Immunology
+BIOL 3250 - Introduction to Animal Behavior
+BIOL 3260 - Editing Genes and Genomes
+BIOL 3270 - General Microbiology with Laboratory
+BIOL 3400 - Functional Morphology of Vertebrates
+BIOL 3410 - Human Anatomy and Physiology I
+BIOL 3420 - Human Anatomy and Physiology II
+BIOL 3430 - Physiological Mechanisms in Health and Disease
+BIOL 3450 - Biodiversity and Conservation
+BIOL 3460 - Transferring to Biology: Foundations for Success
+BIOL 3510 - Field Biology at Mountain Lake Biological Station
+BIOL 3559 - New Course in Biology
+BIOL 3910 - Research in the Life Sciences
+BIOL 3920 - Research in Biology
+BIOL 4005 - Functional Genomics Laboratory: Disease Mechanisms & Cures
+BIOL 4011 - Homeostasis: The Wisdom of the Body
+BIOL 4012 - Evolution and Ecology of Infectious Diseases
+BIOL 4013 - Stem Cells in Development and Disease
+BIOL 4014 - Cellular Origins of Animal Diversity
+BIOL 4016 - Genetic Approaches to Precision Medicine
+BIOL 4017 - The Immortal Germ Line
+BIOL 4018 - NextGen Sequencing: Minion the Microbe Detective
+BIOL 4019 - Psychopharmacology of Plants
+BIOL 4020 - Computational Evolutionary Biology Lab
+BIOL 4021 - Advances in Regenerative Biology
+BIOL 4030 - The Study of Neuroscience from Molecules to Minds Laboratory
+BIOL 4040 - Laboratory in Cell Biology
+BIOL 4045 - Neurodegenerative Diseases
+BIOL 4046 - Neural Injury and Disease
+BIOL 4047 - Neural Development Laboratory: The Zebrafish Model
+BIOL 4070 - Developmental Biology Laboratory
+BIOL 4080 - Advanced Hormones and Behavior
+BIOL 4130 - Population Ecology and Conservation Biology
+BIOL 4150 - Evolution of Sex
+BIOL 4155 - Sex and the Genome: Causes and Consequences
+BIOL 4190 - Biological Clocks
+BIOL 4200 - Networks in Biology
+BIOL 4250 - Human Genetics
+BIOL 4260 - Cellular Mechanisms
+BIOL 4270 - Animal Behavior Laboratory
+BIOL 4280 - The Genetic Basis of Behavior
+BIOL 4300 - The Origin of Species
+BIOL 4310 - Sensory Neurobiology
+BIOL 4320 - Signal Transduction: How cells talk to each other
+BIOL 4330 - Wiring the Brain
+BIOL 4410 - Molecular Biology and Genetics
+BIOL 4430 - Experimental Plant Biology Laboratory: Drugs & Infectious Diseases
+BIOL 4510 - Field Biology at Mountain Lake Biological Station
+BIOL 4559 - New Course in Biology
+BIOL 4560 - Electric Crayfish: Elements of Neurophysiology
+BIOL 4585 - Selected Topics in Biology
+BIOL 4610 - Molecular Evolution: Diversity, Mutants, and the Biological Myth of Race
+BIOL 4660 - How do they do it? Method and Logic in Biomedical Science
+BIOL 4751 - Plant Diversity& Conservation: Bioinformatics and Systematics
+BIOL 4752 - Stream Ecology
+BIOL 4754 - Field Herpetology
+BIOL 4755 - Field Biology of Fishes
+BME 1501 - Special Topics
+BME 2000 - Biomedical Engineering Design and Discovery
+BME 2101 - Physiology I for Engineers
+BME 2102 - Physiology II
+BME 2104 - Cell and Molecular Biology for Engineers
+BME 2220 - Biomechanics
+BME 2315 - Computational Biomedical Engineering
+BME 3030 - Design and Innovation in Medicine
+BME 3040 - Regulation & Design of Biomedical Products
+BME 3080 - Biomedical Engineering Integrated Design and Experimental Analysis (IDEAS)
+BME 3090 - Biomedical Engineering Integrated Design and Experimental Analysis (IDEAS)
+BME 3240 - Biotransport
+BME 3310 - Biomedical Systems Analysis and Design
+BME 3636 - Neural Network Models of Cognition and Brain Computation
+BME 4063 - Biomedical Engineering Capstone Design I
+BME 4064 - Biomedical Engineering Capstone Design II
+BME 4280 - Motion Biomechanics
+BME 4290 - Stem Cell Engineering
+BME 4315 - Systems Bioengineering
+BME 4350 - Biomedical Engineering Data Science
+BME 4360 - Molecular Data Science
+BME 4370 - Quantitative Biological Reasoning
+BME 4380 - Microbial Biomedical Engineering
+BME 4390 - Bioreaction Kinetics: Biomedical & Pharmacological Perspectives
+BME 4414 - Biomaterials
+BME 4417 - Tissue Engineering
+BME 4550 - Special Topics in Biomedical Engineering
+BME 4641 - Bioelectricity
+BME 4783 - Medical Imaging Modalities
+BME 4806 - Biomedical Applications of Genetic Engineering
+BME 4890 - Nanomedicine
+BME 4993 - Independent Study
+BME 4995 - Biomedical Engineering Advanced Projects
+CHE 1501 - Special Topics in Chemical Engineering
+CHE 2202 - Thermodynamics
+CHE 2215 - Material and Energy Balances
+CHE 2216 - Modeling and Simulation in Chemical Engineering
+CHE 2246 - Introduction to Biotechnology
+CHE 2595 - Special Topics in Chemical Engineering
+CHE 3316 - Chemical Thermodynamics and Staged Unit Operations
+CHE 3318 - Chemical Reaction Engineering
+CHE 3321 - Transport Processes I: Momentum Transfer
+CHE 3322 - Transport Processes II: Heat and Mass Transfer
+CHE 3347 - Biochemical Engineering
+CHE 3398 - Chemical Engineering Laboratory I
+CHE 3610 - Physical Chemistry for Engineers
+CHE 4417 - Tissue Engineering
+CHE 4442 - Applied Surface Chemistry
+CHE 4445 - Fundamentals of Process Safety
+CHE 4448 - Bioseparations Engineering
+CHE 4449 - Polymer Chemistry and Engineering
+CHE 4450 - Energy Science and Technologies
+CHE 4452 - Data Science in Chemical Engineering
+CHE 4456 - Bioproduct and Bioprocess Engineering
+CHE 4474 - Process Synthesis, Modeling, and Control
+CHE 4475 - Process Safety in Design
+CHE 4476 - Chemical Engineering Design
+CHE 4491 - Chemical Engineering Laboratory II
+CHE 4561 - Special Topics in Chemical Engineering
+CHE 4562 - Special Topics in Chemical Engineering
+CHE 4995 - Chemical Engineering Research
+CHEM 1330 - Chemistry, Cooking, & Culture: An Exploration of Food
+CHEM 1400 - Foundations of Chemical Principles
+CHEM 1410 - Introductory College Chemistry I
+CHEM 1411 - Introductory College Chemistry I Laboratory
+CHEM 1420 - Introductory College Chemistry II
+CHEM 1421 - Introductory College Chemistry II Laboratory
+CHEM 1500 - Chemistry for Health Sciences
+CHEM 1559 - New Course in Chemistry
+CHEM 1810 - Principles of Chemical Structure (Accelerated)
+CHEM 1811 - Principles of Chemical Structure Laboratory (Accelerated)
+CHEM 1820 - Principles of Organic Chemistry (Accelerated)
+CHEM 1821 - Principles of Organic Chemistry Laboratory (Accelerated)
+CHEM 2120 - The Chemist’s Compass: Professional Ethics are Personal
+CHEM 2311 - Organic Chem Lab I for Non-Chemistry Majors/Minors
+CHEM 2321 - Organic Chem Lab II for Non-Chemistry Majors/Minors
+CHEM 2410 - Organic Chemistry I
+CHEM 2411 - Organic Chemistry I Laboratory
+CHEM 2420 - Organic Chemistry II
+CHEM 2421 - Organic Chemistry II Laboratory
+CHEM 2559 - New Course in Chemistry
+CHEM 2810 - Principles of Organic & Bioorganic Chemistry
+CHEM 2811 - Principles of Organic and Bioorganic Chemistry Laboratory (Accelerated)
+CHEM 2820 - Principles of Chemical Thermodynamics and Kinetics (Accelerated)
+CHEM 3110 - Mechanisms of Memory
+CHEM 3121 - Advanced Synthetic Techniques Laboratory
+CHEM 3130 - Mechanisms of Memory
+CHEM 3410 - Physical Chemistry - Quantum Theory
+CE 1501 - Special Topics in Civil & Environmental Engineering
+CE 2001 - Sustainability Science
+CE 2010 - Civil Engineering Techniques
+CE 2020 - Engineering Economic Analysis
+CE 2030 - Management of Engineering and Construction Projects
+CE 2100 - Introduction to Environmental Engineering
+CE 2110 - Environmental Engineering Laboratory
+CE 2300 - Statics
+CE 2310 - Strength of Materials
+CE 2320 - Dynamics
+CE 2500 - Special Topics in Civil Engineering
+CE 2559 - Special Topic in Semester at Sea
+CE 2720 - Design & Construction of Concrete Canoe
+CE 3000 - Civil Engineering Systems Analysis
+CE 3010 - Project Business Planning
+CE 3030 - Land Development Engineering
+CE 3050 - Energy Systems and the Environment
+CE 3100 - Water for the World
+CS 1010 - Introduction to Information Technology
+CS 1110 - Introduction to Programming
+CS 1111 - Introduction to Programming
+CS 1112 - Introduction to Programming
+CS 1113 - Introduction to Programming
+CS 1501 - Special Topics in Computer Science
+CS 1511 - Special Topics in Computer Science
+CS 2100 - Data Structures and Algorithms 1
+CS 2110 - Software Development Methods
+CS 2120 - Discrete Mathematics and Theory 1
+CS 2130 - Computer Systems and Organization 1
+CS 2150 - Program and Data Representation
+CS 2501 - Special Topics in Computer Science
+CS 2910 - CS Education Practicum
+CS 2993 - Independent Study
+CS 3100 - Data Structures and Algorithms 2
+CS 3102 - Theory of Computation
+CS 3120 - Discrete Mathematics and Theory 2
+CS 3130 - Computer Systems and Organization 2
+CS 3140 - Software Development Essentials
+CS 3205 - HCI in Software Development
+CS 3240 - Software Engineering
+CS 3250 - Software Testing
+CS 3330 - Computer Architecture
+CS 3501 - Special Topics in Computer Science
+CS 3710 - Introduction to Cybersecurity
+CS 4102 - Algorithms
+CS 4260 - Internet Scale Applications
+CS 4330 - Advanced Computer Architecture
+CS 4414 - Operating Systems
+CS 4434 - Dependable Computing Systems
+CS 4444 - Introduction to Parallel Computing
+CS 4457 - Computer Networks
+CS 4501 - Special Topics in Computer Science
+CS 4610 - Programming Languages
+CS 4620 - Compilers
+CS 4630 - Defense Against the Dark Arts
+CS 4640 - Programming Languages for Web Applications
+CS 4710 - Artificial Intelligence
+CS 4720 - Mobile Application Development
+CS 4730 - Computer Game Design
+CS 4740 - Cloud Computing
+CS 4750 - Database Systems
+CS 4760 - Network Security
+CS 4770 - Natural Language Processing
+CS 4771 - Reinforcement Learning
+CS 4774 - Machine Learning
+CS 4790 - Cryptocurrency
+CS 4810 - Introduction to Computer Graphics
+CS 4970 - Capstone Practicum I
+DS 1001 - Foundation of Data Science
+DS 1002 - Programming for Data Science
+DS 2002 - Data Science Systems
+DS 2003 - Communicating with Data
+DS 2004 - Data Ethics
+DS 2022 - Introduction to Computing
+DS 2023 - Communicating with Data
+DS 2024 - Ethics & Policy in Data Science
+DS 2026 - Computational Probability
+DS 2126 - Mathematics for Data Science
+DS 3001 - Foundations of Machine Learning
+DS 3021 - Predictive Analytics
+DS 3022 - Data Engineering
+ECON 1100 - Global Macroeconomic Issues
+ECON 1559 - New Course in Economics
+ECON 2010 - Principles of Economics: Microeconomics
+ECON 2020 - Principles of Economics: Macroeconomics
+ECON 2060 - American Economic History
+ECON 2070 - Introduction to Economics of Gender at Work
+ECON 2559 - New Course in Economics
+ECON 3010 - Intermediate Microeconomics
+ECON 3020 - Intermediate Macroeconomics
+ECON 3030 - Money and Banking
+ECON 3040 - The Economics of Education
+ECON 3080 - Law and Economics of Big Risks
+ECON 3110 - Mathematical Microeconomics
+ECON 3200 - The Economics of Globalization
+ECON 3430 - Economics of Sustainability and the Environment
+ECON 3559 - New Course in Economics
+ECON 3600 - Economics of the Art Market
+ECON 3640 - The Economics of Africa
+ECON 3650 - The Economics of India
+ECON 3720 - Introduction to Econometrics
+ECON 3820 - Introduction to Behavioral Economics
+ECON 4010 - Game Theory
+ECON 4020 - Auction Theory and Practice
+ECON 4030 - Market Design: Engineering a Better World
+ECON 4070 - Economics and Gender
+ECON 4080 - Law and Economics
+ECON 4095 - Dynamic Economics with Applications
+ECON 4110 - Competitive Strategy
+ECON 4150 - Economics of Labor
+ECON 4160 - Economics of Health
+ECON 4170 - The Economics of Risk, Uncertainty, and Information
+ECON 4175 - A History of Risk Management
+ECON 4190 - Industrial Organization
+ECON 4195 - Empirical Industrial Organization
+ECON 4200 - Antitrust Policy
+ECON 4210 - International Trade: Theory and Policy
+ECON 4220 - International Finance and Macroeconomics
+ECON 4230 - Seminar on Trade and Development
+ECON 4240 - Economics of Immigration
+ECON 4300 - Public Choice
+ECON 4310 - Economics of the Public Sector
+ECON 4340 - The Theory of Financial Markets
+ECON 4350 - Corporate Finance
+ECON 4360 - Empirical Finance
+ECON 4365 - Global Financial Markets
+ECON 4370 - Behavioral Finance
+ECON 4390 - The Economic Theory of Advertising
+ECON 4400 - Topics in Economic History
+ECON 4420 - Macroeconomic Policy
+ECON 4430 - Environmental Economics
+ECON 4440 - Economic Inequality
+ECON 4444 - Artificial Intelligence and the Future of Work
+ECON 4445 - Policy Analysis
+ECON 4500 - Topic Courses in Econ
+ECON 4559 - New Course in Economics
+ECON 4590 - Majors Seminar
+ECON 4610 - Economic Development
+ECON 4620 - Seminar on Development Economics
+ECON 4720 - Econometric Methods
+ECON 4740 - Introduction to Algorithmic Economics
+ECON 4820 - Experimental Economics
+ECON 4880 - Seminar in Policy Analysis
+ECON 4990 - Distinguished Majors Seminar
+ECON 4993 - Independent Study
+ECE 1501 - Special Topics in Electrical & Computer Engineering
+ECE 2066 - Science of Information
+ECE 2200 - Applied Physics II
+ECE 2300 - Applied Circuits
+ECE 2330 - Digital Logic Design
+ECE 2410 - Intro to Machine Learning
+ECE 2435 - Microcomputer Organization
+ECE 2501 - Special Topics in Electrical and Computer Engineering
+ECE 2502 - Special Topics in Electrical and Computer Engineering
+ECE 2550 - Topics in Applied Research and Design Lab
+ECE 2600 - Electronics
+ECE 2630 - ECE Fundamentals I
+ECE 2660 - ECE Fundamentals II
+ECE 2700 - Signals and Systems
+ECE 3103 - Solid State Devices
+ECE 3209 - Electromagnetic Fields
+ECE 3250 - Electromagnetic Energy Conversion
+ECE 3251 - Electromagnetic Energy Conversion Lab
+ECE 3360 - Printed Circuit Board Design
+ECE 3430 - Introduction to Embedded Computer Systems
+ECE 3501 - Special Topics in Electrical and Computer Engineering
+ECE 3502 - Special Topics in Electrical and Computer Engineering
+ECE 3660 - Microelectronic Circuits
+ECE 3750 - ECE Fundamentals III
+ECE 3780 - Foundations of Data Analysis
+ECE 4060 - Autonomous Mobile Robots
+ECE 4103 - Solid State Devices for Renewable Energy Conversion
+ECE 4130 - Fundamentals of Photovoltaics and Solar Energy
+ECE 4140 - Fundamentals of Nanoelectronics
+ECE 4209 - RF Circuit Design and Wireless Systems
+ECE 4230 - Optical and Quantum Electronics
+ECE 4265 - Microwave Engineering Laboratory
+ECE 4332 - Introduction to VLSI Design
+ECE 4380 - AI Hardware
+ECE 4430 - Real-time Embedded Systems
+ECE 4434 - Dependable Computing Systems
+ECE 4435 - Computer Architecture & Design
+ECE 4440 - Electrical and Computer Engineering Capstone
+ECE 4457 - Computer Networks
+ECE 4501 - Special Topics in Electrical and Computer Engineering
+ECE 4502 - Special Topics in Electrical and Computer Engineering
+ECE 4550 - Applied Research and Design Lab
+ECE 4635 - Low-Power Wireless Transceivers
+ECE 4660 - Analog Integrated Circuits
+ECE 4710 - Communications
+ECE 4715 - Communication Systems Laboratory
+ECE 4750 - Digital Signal Processing
+ECE 4784 - Machine Learning for Wireless Communications
+ECE 4850 - Linear Control Systems
+ECE 4855 - Control Laboratory
+ECE 4860 - Digital Control Systems
+ECE 4907 - Electrical and Computer Engineering Research Projects
+ECE 4908 - Electrical Engineering Projects
+ECE 4991 - Electrical Engineering Capstone
+EGMT 1510 - Engaging Aesthetics
+EGMT 1520 - Empirical & Scientific Engagement
+EGMT 1530 - Engaging Differences
+EGMT 1540 - Ethical Engagement
+EGMT 2500 - Integration and Learning in the Engagements
+ENGR 900 - International Scholars Independent Study
+ENGR 1010 - Engineering Foundations 1
+ENGR 1020 - Engineering Foundations 2
+ENGR 1410 - Synthesis Design I
+ENGR 1420 - Synthesis Design II
+ENGR 1501 - Special Topics
+ENGR 1520 - Explorations in Engineering
+ENGR 1559 - Special Topics in Engineering
+ENGR 1595 - Explorations–First-Year Engineering Seminar
+ENGR 1624 - Introduction to Engineering
+ENGR 2500 - Introduction to Nanoscience and Technology
+ENGR 2595 - Special Topics in Engineering
+ENGR 2599 - Special Topics in Engineering
+ENGR 2993 - Independent Study
+ENGR 2995 - Research for Credit
+ENGR 3030 - Scientific Graphics for Undergraduate Researchers
+ENGR 3040 - Experimental Design for Undergraduate Researchers
+ENGR 3501 - Special Topics in Engineering
+ENGR 3502 - Special Topics in Engineering
+ENGR 3580 - Rodman Scholars Seminar
+ENGR 4020 - Multidisciplinary Design and Development II
+ENGR 4030 - Technical Writing and Publication for Undergraduate Researchers
+ENGR 4595 - Special Topics in Engineering
+ENGR 4599 - Special Topics in Engineering
+ENGR 4880 - Business and Technical Leadership in Engineering
+ENWR 1501 - Writing-Edge
+ENWR 1505 - Writing & Critical Inquiry Stretch I
+ENWR 1506 - Writing & Critical Inquiry Stretch II
+ENWR 1507 - Writing & Critical Inquiry Stretch I for Multilingual Writers
+ENWR 1508 - Writing & Critical Inquiry Stretch II for Multilingual Writers
+ENWR 1510 - Writing and Critical Inquiry
+ENWR 1520 - Writing and Critical Inquiry: Community Engagement
+ENWR 1530 - Writing & Critical Inquiry Lecture
+ENWR 1559 - New Course in Writing and Rhetoric
+ENWR 2377 - Rebuilding (and Expanding) Democracy: A Workshop With Global Advocates
+ENWR 2510 - Advanced Writing Seminar
+ENWR 2520 - Special Topics in Writing
+ENWR 2550 - Topics in Digital Writing and Rhetoric
+ENWR 2559 - New Course in Writing and Rhetoric
+ENWR 2610 - Writing with Style
+ENWR 2640 - Writing as Technology
+ENWR 2650 - Writing About Medicine
+ENWR 2700 - News Writing
+ENWR 2800 - Public Speaking
+ENWR 3500 - Topics in Advanced Writing & Rhetoric
+ENWR 3550 - Advanced Topics in Digital Writing and Rhetoric
+ENWR 3559 - New Course in Writing and Rhetoric
+ENWR 3620 - Writing & Tutoring Across Cultures
+ENWR 3630 - Rewriting Yourself: Studies in Literacy and the Brain
+ENWR 3640 - Writing with Sound
+ENWR 3660 - Travel Writing
+ENWR 3665 - Writing about the Environment
+ENWR 3680 - Writing and Documentary Film
+ENWR 3720 - Arguing like a Scholar
+ENWR 3730 - African American Rhetorics
+ENWR 3740 - Black Women’s Writing & Rhetoric
+ENWR 3750 - Rhetoric, Propaganda, and Conspiracy Theories
+ENWR 3760 - Studies in Cultural Rhetoric
+ENWR 3810 - Making Books: Introduction to Book Editing and Publishing
+ENWR 3900 - Career-Based Writing and Rhetoric
+ENWR 4559 - New Course in Academic, Professional, and Creative Writing
+ENWR 4993 - Independent Study
+FREN 116 - Intensive Introductory French
+FREN 216 - Intensive Intermediate French
+FREN 1000 - Reading
+FREN 1010 - Elementary French I
+FREN 1020 - Elementary French II
+FREN 1050 - Accelerated Elementary French
+FREN 1559 - New Course in French Literature and General Linguistics
+FREN 2010 - Intermediate French I
+FREN 2020 - Intermediate French II
+FREN 2020P - Placement for FREN 2020
+MSE 2010 - Materials That Shape Our Civilization
+MSE 2090 - Introduction to Materials Science
+MSE 2101 - Materials Science Investigations: Properties
+MSE 2200 - Introduction to Additive Manufacturing and 3-D Printing
+MSE 2300 - Science of Cooking: From Modern Cuisine to Soft Matter Science
+MSE 2500 - Special Topics in Materials Science and Engineering
+MSE 3050 - Thermodynamics and Phase Equilibria of Materials
+MSE 3060 - Structures and Defects of Materials
+MSE 3070 - Kinetics and Phase Transformation in Materials
+MSE 3080 - Corrosion, Batteries and Fuel Cells
+MSE 3101 - Materials Science Investigations
+MSE 3610 - Aerospace Materials
+MSE 3670 - Materials for Electronic, Magnetic and Optical Applications
+MSE 4055 - Nanoscale Science & Technology
+MSE 4200 - Additive Manufacturing of Metals
+MSE 4210 - Materials Processing
+MSE 4220 - Polymer Physics
+MSE 4270 - Introduction to Atomistic Simulations
+MSE 4320 - Origins of Mechanical Behavior
+MSE 4592 - Special Topics in Materials Science
+MSE 4610 - Materials Capstone Design 1
+MSE 4620 - Materials Capstone Design 2
+MSE 4960 - Special Project in Materials Science and Engineering
+MATH 1110 - Probability/Finite Mathematics
+MATH 1140 - Financial Mathematics
+MATH 1150 - The Shape of Space
+MATH 1160 - Algebra, Number Systems, and Number Theory
+MATH 1190 - A Survey of Calculus I with Algebra
+MATH 1191 - Survey of Calculus IA
+MATH 1192 - Survey of Calculus IB
+MATH 1210 - A survey of Calculus I
+MATH 1220 - A Survey of Calculus II
+MATH 1310 - Calculus I
+MATH 1320 - Calculus II
+MATH 1559 - New Course in Mathematics
+MATH 2310 - Calculus III
+MATH 2315 - Advanced Calculus and Linear Algebra I
+MATH 2559 - New Course in Mathematics
+MATH 3000 - Transition to Higher Mathematics
+MATH 3100 - Introduction to Probability
+MATH 3250 - Ordinary Differential Equations
+MATH 3310 - Basic Real Analysis
+MATH 3315 - Advanced Calculus and Linear Algebra II
+MATH 3340 - Complex Variables with Applications
+MATH 3350 - Applied Linear Algebra
+MATH 3351 - Elementary Linear Algebra
+MATH 3354 - Survey of Algebra
+MATH 3559 - New Course in Mathematics
+MATH 4040 - Discrete Mathematics
+MATH 4110 - Introduction to Stochastic Processes
+MATH 4140 - Mathematics of Derivative Securities
+MATH 4220 - Partial Differential Equations and Applied Mathematics
+MATH 4250 - Differential Equations and Dynamical Systems
+MATH 4300 - Elementary Numerical Analysis
+MATH 4310 - Introduction to Real Analysis
+MATH 4330 - Calculus on Manifolds
+MATH 4452 - Algebraic Coding Theory
+MATH 4530 - Topics in Analysis
+MATH 4559 - New Course in Mathematics
+MATH 4651 - Advanced Linear Algebra
+MATH 4652 - Introduction to Abstract Algebra
+MATH 4658 - Galois Theory
+MATH 4660 - Algebraic Combinatorics
+MATH 4720 - Introduction to Differential Geometry
+MATH 4750 - Introduction to Knot Theory
+MATH 4770 - General Topology
+MATH 4840 - Introduction to Mathematical Research
+MATH 4900 - Distinguished Major Thesis
+MATH 4901 - Distinguished Major Thesis
+MATH 4993 - Independent Study
+MAE 1501 - Special Topics in Mechanical & Aerospace Engineering
+MAE 2020 - Introduction to Mechanical Engineering
+MAE 2030 - Introduction to Aerospace Engineering
+MAE 2040 - Computer Aided Design
+MAE 2100 - Thermodynamics
+MAE 2300 - Statics
+MAE 2310 - Strength of Materials
+MAE 2320 - Dynamics
+MAE 2330 - Mechanics Laboratory
+MAE 2501 - Special Topics in Mechanical Engineering
+MAE 2502 - Special Topics in Mechanical Engineering
+MAE 2503 - Special Topics in Aerospace Engineering
+MAE 2504 - Special Topics in Aerospace Engineering
+MAE 3010 - Astronautics
+MAE 3130 - Nanoscale Heat Transfer
+MAE 3140 - Elements of Heat and Mass Transfer
+MAE 3210 - Fluid Mechanics
+MAE 3215 - Incompressible Aerodynamics
+MAE 3220 - Compressible Aerodynamics
+MAE 3230 - Thermal Fluids Laboratory
+MAE 3310 - Aerospace Structures
+MAE 3420 - Computational Methods in Mechanical & Aerospace Engineering
+MAE 3501 - Special Topics in Mechanical Engineering
+MAE 3502 - Special Topics in Mechanical Engineering
+MAE 3503 - Special Topics in Aerospace Engineering
+MAE 3504 - Special Topics in Aerospace Engineering
+MAE 3610 - Aerospace Materials
+MAE 3620 - Machine Elements and Fatigue in Design
+MAE 3710 - Mechanical Systems
+MAE 3720 - Dynamic Systems and Control
+MAE 3730 - Flight Vehicle Dynamics
+MAE 3820 - Aerodynamics Laboratory
+MAE 3840 - Mechanical Engineering Laboratory
+MAE 4120 - Aerospace Propulsion
+MAE 4260 - Robotic Autonomy
+MAE 4270 - Experimental Robotics
+MAE 4300 - Wind Energy
+MAE 4501 - Special Topics in Mechanical Engineering
+MAE 4502 - Special Topics in Mechanical Engineering
+MAE 4503 - Special Topics in Aerospace Engineering
+MAE 4504 - Special Topics in Aerospace Engineering
+MAE 4511 - Mechanical Engineering Special Project
+MAE 4512 - Mechanical Engineering Special Project
+MAE 4513 - Aerospace Engineering Special Projects
+MAE 4514 - Aerospace Engineering Special Projects
+MAE 4605 - Manufacturing and Process Technology
+MAE 4610 - Mechanical Engineering Design I
+MAE 4620 - Mechanical Engineering Design II
+MAE 4710 - Mechatronics
+MAE 4720 - Advanced Mechatronics
+MAE 4730 - Introduction to Automatic Controls
+MAE 4740 - Mechanical Vibrations
+MAE 4790 - Aerospace Engineering Design I
+MAE 4800 - Aerospace Engineering Design II
+NESC 3450 - The Study of Neuroscience from Molecules to Minds
+NESC 3559 - New Course in Neuroscience
+NESC 3960 - Research in Neuroscience
+NESC 3980 - NESC DMP - Current Topics in Neuroscience I
+NESC 3985 - NESC DMP - Current Topics in Neuroscience II
+NESC 3995 - Research in Neuroscience
+NESC 4030 - The Study of Neuroscience from Molecules to Minds
+NESC 4046 - Neural Injury and Disease
+NESC 4047 - Neural Development Laboratory: The Zebrafish Model
+NESC 4245 - Neuroscience through the Nobels
+NESC 4265 - Developmental Neurobiology
+NESC 4559 - New Course in Neuroscience
+NESC 4960 - Research in Neuroscience
+NESC 4970 - Distinguished Majors Thesis
+NESC 4980 - Distinguished Majors Thesis
+NURS 1010 - First Year Seminar: Pathways to Success
+NURS 1559 - New Course: Undergraduate Nursing
+NURS 2559 - New Course: Undergraduate Nursing
+NURS 3003 - Nursing Leadership in Action
+NURS 3005 - Perioperative Nursing
+NURS 3006 - Oncology Nursing and End-of-Life Nursing
+NURS 3559 - New Course: Undergraduate Nursing
+NURS 4006 - Practicum in Leadership Development
+NURS 4010 - Nurse Residency Program - Part I
+NURS 4011 - Nurse Residency Program - Part II
+NURS 4012 - Nurse Residency Program - Part III
+NURS 4501 - Building Health in the Caribbean
+NURS 4559 - New Course: Undergraduate Nursing
+NURS 4950 - Distinguished Majors Seminar I
+NURS 4951 - Distinguished Majors Seminar II
+NURS 4993 - Independent Study
+NURS 4994 - Practicum in Nursing
+NUCO 2130 - Therapeutic Principles of Nursing Care
+NUCO 2210 - Foundations of Nursing CARE
+NUCO 2220 - Cells to Society for Nursing Practice
+NUCO 2330 - Health Assessment
+NUCO 2440 - Principles of Case-Based Learning
+NUCO 3110 - Patient-Family Centered Care: Adult-Gero
+NUCO 3310 - Patient-Family Centered Care: Pediatrics
+NUCO 3610 - Patient-Family Centered Care: Maternal/Child
+NUCO 4056 - Introduction to Health Policy
+NUCO 4110 - Patient and Family Centered Care: Complex Health Conditions
+NUCO 4210 - Patient-Family Centered Care: Public and Population Health
+NUCO 4310 - Patient-Family Centered Care: Mental Health Nursing
+NUCO 4420 - Foundations of Professional Nursing
+NUCO 4435 - Transition to Baccalaureate Nursing Practice
+NUCO 4440 - Transformative Nursing Practice:Capstone Experience
+NUCO 4450 - Population and Public Health Nursing Perspectives
+NUCO 4559 - New Course in Undergraduate Nursing
+NUCO 4710 - Team-Based Care Synthesis
+NUCO 4720 - Transition to Practice: Synthesis Practicum
+NUCO 4730 - Professional Nursing Practice Synthesis
+NUCO 4800 - Critical and Progressive Care Nursing
+PHIL 1000 - Introduction to Philosophy
+PHIL 1330 - Virtual Worlds and Philosophy
+PHIL 1410 - Forms of Reasoning
+PHIL 1510 - Introductory Philosophy Seminars
+PHIL 1710 - Human Nature
+PHIL 1730 - Introduction to Moral and Political Philosophy
+PHIL 1740 - Issues of Life and Death
+PHIL 2060 - Philosophical Problems in Law
+PHIL 2110 - History of Philosophy: Ancient and Medieval
+PHIL 2120 - History of Philosophy: Modern
+PHIL 2350 - Minds, Machines, and Persons
+PHIL 2420 - Introduction to Symbolic Logic
+PHIL 2500 - Survey on a Philosophical Topic
+PHIL 2510 - Seminar in Philosophy
+PHIL 2520 - Seminar in Bioethics
+PHIL 2640 - Rational Choice and Happiness
+PHIL 2652 - Animal Minds and Animal Ethics
+PHIL 2660 - Philosophy of Religion
+PHIL 2780 - Ancient Political Thought
+PHIL 2820 - Philosophy of Health and Health Care
+PHIL 3010 - Darwin and Philosophy
+PHIL 3110 - Plato
+PHIL 3120 - Aristotle
+PHIL 3140 - History of Medieval Philosophy
+PHIL 3150 - 17th Century Philosophy
+PHIL 3160 - 18th Century Philosophy
+PHIL 3170 - Kant
+PHIL 3180 - Nietzsche
+PHIL 3185 - Hegel
+PHIL 3310 - Metaphysics
+PHIL 3320 - Epistemology
+PHIL 3330 - Philosophy of Mind
+PHIL 3350 - Philosophy of Science
+PHIL 3400 - Introduction to Non-Classical Logic
+PHIL 3500 - Seminar in Philosophy
+PHIL 3520 - Topics in Contemporary Philosophy
+PHIL 3559 - New Course: PHIL
+PHIL 3620 - Science Fiction & Philosophy
+PHYS 1010 - The Physical Universe
+PHYS 1020 - The Physical Universe II
+PHYS 1050 - How Things Work
+PHYS 1060 - How Things Work
+PHYS 1090 - Galileo and Einstein
+PHYS 1110 - Energy, Science and Society
+PHYS 1130 - Physics of Sports
+PHYS 1420 - Introductory Physics 1: Classical Mechanics, Waves, and Thermodynamics
+PHYS 1425 - Introductory Physics 1 for Engineers
+PHYS 1429 - Introductory Physics 1 Workshop
+PHYS 1559 - New Course in Physics
+PHYS 1655 - Introduction to Python for Scientists and Engineers
+PHYS 1660 - Practical Computing for the Physical Sciences
+PHYS 1670 - Introduction to Data Mining: Teaching Machines to Think Like Scientists
+PHYS 1930 - Physics in the 21st Century
+PHYS 2010 - Principles of Physics 1 for Pre-Health Students
+PHYS 2020 - Principles of Physics 2 for Pre-Health Students
+PHYS 2030 - Principles of Physics 1 Workshop
+PHYS 2040 - Principles of Physics 2 Workshop
+PHYS 2410 - Introductory Physics 2: Electricity, Magnetism and Optics
+PHYS 2415 - Introductory Physics 2 for Engineers
+PHYS 2419 - Introductory Physics 2 Workshop
+PHYS 2559 - New Course in Physics
+PHYS 2620 - Modern Physics
+PHYS 2640 - Elementary Laboratory II
+PHYS 2660 - Fundamentals of Scientific Computing
+PHYS 2720 - Problem Solving and Special Topics in Classical Physics
+PHYS 3040 - Physics of the Human Body
+PHYS 3110 - Widely Applied Physics
+PHYS 3120 - Applied Physics: Energy
+PHYS 3140 - Intermediate Laboratory
+PHYS 3150 - Electronics Laboratory
+PHYS 3170 - Advanced Laboratory A
+PHYS 3180 - Advanced Laboratory B
+PHYS 3210 - Classical Mechanics
+PHYS 3250 - Applied Nuclear Physics
+PHYS 3310 - Thermal Physics
+PHYS 3340 - Mathematics for Physics
+PHYS 3420 - Electricity and Magnetism I
+PHYS 3430 - Electricity and Magnetism II
+PHYS 3559 - New Course in Physics
+PHYS 3620 - Introduction to Condensed Matter Physics
+PHYS 3630 - Computational Physics
+PHYS 3650 - Quantum Physics I
+PHYS 3660 - Quantum Physics II
+PHYS 3993 - Independent Study
+PHYS 3995 - Research
+PSYC 1010 - Introductory Psychology
+PSYC 1020 - Hoos Connected: Leadership and Communication
+PSYC 1559 - New Course in Psychology
+PSYC 2005 - Research Methods and Data Analysis I
+PSYC 2150 - Introduction to Cognition
+PSYC 2200 - A Survey of the Neural Basis of Behavior
+PSYC 2300 - Introduction to Perception
+PSYC 2410 - Abnormal Psychology
+PSYC 2500 - Topics in Psychology
+PSYC 2559 - New Course in Psychology
+PSYC 2600 - Introduction to Social Psychology
+PSYC 2700 - Introduction to Child Psychology
+PSYC 3006 - Research Methods and Data Analysis II
+PSYC 3100 - Learning and the Neuroscience of Behavior
+PSYC 3160 - Cognitive Neuroscience
+PSYC 3200 - Fundamentals of Neuroscience
+PSYC 3210 - RM: Psychobiology Laboratory
+PSYC 3235 - Introduction to Epigenetics
+PSYC 3240 - Animal Minds
+PSYC 3260 - Hidden Figures: Brain Science Through Diversity
+PSYC 3280 - RM: Imag(in)e Neurons-Brain Function Thru a Lens
+PSYC 3310 - RM: R Applications in Psychology
+PSYC 3326 - Human Social Relationships
+PSYC 3330 - RM: Data Modeling with Regression in R
+PSYC 3400 - Personality Psychology
+PSYC 3415 - Research Methods in Developmental Psychology
+PSYC 3420 - The Nature Nurture Debate
+PSYC 3439 - RM: Social Psychology
+PSYC 3440 - Child Psychopathology
+PSYC 3445 - Introduction to Clinical Psychology
+PSYC 3450 - The Psychology of Women and Gender
+PSYC 3480 - Adolescence: Theory and Development
+PSYC 3490 - Infant Development
+PSYC 3500 - Special Topics in Psychology
+PSYC 3559 - New Course in Psychology
+PSYC 3560 - Undergraduate Teaching Experience
+PSYC 3590 - Research in Psychology
+PSYC 3690 - Companion to Research in Psychology
+SOC 1595 - Special Topics in Social Issues
+SOC 2010 - Principles of Sociology
+SOC 2052 - Sociology of the Family
+SOC 2056 - The Sociology of Culture
+SOC 2230 - Criminology
+SOC 2241 - Crime and Punishment in Britain and the United States
+SOC 2280 - Medical Sociology
+SOC 2320 - Gender and Society
+SOC 2410 - Sociology of Sport
+SOC 2442 - Systems of Inequality
+SOC 2470 - American Society and Popular Culture
+SOC 2500 - Special Topics in Sociology (J Term Course)
+SOC 2520 - Topics in Death & Dying
+SOC 2559 - New Course in Sociology
+SOC 2595 - Special Topics in Sociology
+SOC 2596 - Special Topics in Sociology
+SOC 2630 - Environment & Society
+SOC 2680 - Introduction to Demography
+SOC 2701 - Health and Welfare in Britain and America: Policy and Practice
+SOC 2820 - Sociology of Ignorance
+SOC 2870 - Immigration and Society
+SOC 2900 - Economy & Society
+SOC 3020 - Introduction to Social Theory
+SOC 3056 - Culture and Power
+SOC 3100 - Feminist Theory
+SOC 3120 - Sociology Research Methods
+SOC 3130 - Introduction to Social Statistics
+SOC 3260 - Prozac Culture
+SPAN 116 - Intensive Introductory Spanish
+SPAN 126 - Intensive Introductory Spanish
+SPAN 160 - Elementary Spanish Online
+SPAN 216 - Intensive Intermediate Spanish
+SPAN 1010 - Elementary Spanish
+SPAN 1020 - Elementary Spanish II
+SPAN 1060 - Accelerated Elementary Spanish
+SPAN 1060P - Placement Credit for SPAN 1060
+SPAN 2010 - Intermediate Spanish
+SPAN 2010P - Placement Credit for SPAN 2010
+SPAN 2020 - Advanced Intermediate Spanish
+SPAN 2020P - Placement Credit for SPAN 2020
+SPAN 2021 - Advanced Intermediate Medical Spanish
+SPAN 3000 - Phonetics: The Sounds of Spanish
+STAT 1100 - Chance: An Introduction to Statistics
+STAT 1120 - Introduction to Statistics
+STAT 1501 - Statistics-Edge
+STAT 1559 - New Course in Statistics
+STAT 1601 - Introduction to Data Science with R
+STAT 1602 - Introduction to Data Science with Python
+STAT 2020 - Statistics for Biologists
+STAT 2120 - Introduction to Statistical Analysis
+STAT 2559 - New Course in Statistics
+STAT 3020 - Intermediate Statistics for Biologists
+STAT 3080 - From Data to Knowledge
+STAT 3110 - Foundations of Statistics
+STAT 3120 - Introduction to Mathematical Statistics
+STAT 3130 - Design and Analysis of Sample Surveys
+STAT 3220 - Introduction to Regression Analysis
+STAT 3250 - Data Analysis with Python
+STAT 3280 - Data Visualization and Management
+STAT 3480 - Nonparametric and Rank-Based Statistics
+STAT 3559 - New Course in Statistics
+STAT 4120 - Applied Linear Models
+STAT 4130 - Applied Multivariate Statistics
+STAT 4160 - Experimental Design
+STAT 4170 - Financial Time Series and Forecasting
+STAT 4220 - Applied Analytics for Business
+STAT 4440 - Bayesian Statistical Analysis
+STAT 4559 - New Course in Statistics
+STAT 4630 - Statistical Machine Learning
+STAT 4800 - Advanced Sports Analytics I
+STAT 4993 - Independent Study
+EBUS 1800 - Business Fundamentals
+EBUS 2570 - Special Topics in Engineering Business
+EBUS 2580 - Special Topics for Engineering Entrepreneurship
+EBUS 2720 - Product Marketing in the Technology Sector
+EBUS 2730 - Deals & Negotiations for Engineers
+EBUS 2810 - Introduction to Technology Entrepreneurship
+EBUS 2820 - Essential Communications for Entrepreneurs
+EBUS 2830 - Innovation and New Ventures
+EBUS 2850 - Government and Entrepreneurship
+EBUS 2860 - Introduction to Intellectual Property
+EBUS 2880 - Invention and Design
+EBUS 2890 - Driving Business Growth Through Innovation
+EBUS 3570 - Special Topics in Engineering Business
+EBUS 3580 - Special Topics for Engineering Entrepreneurship
+EBUS 3840 - Entrepreneurial Finance
+EBUS 4580 - Special Topics for Engineering Entrepreneurship
+EBUS 4700 - Innovation Garage
+EBUS 4810 - New Product Development
+SYS 2001 - Case Studies in Systems Engineering Concepts
+SYS 2054 - Systems Case Studies
+SYS 2055 - Technology Leaders Colloquium
+SYS 2201 - Computational Methods for AI Systems
+SYS 2202 - Data and Information Engineering
+SYS 2501 - Special Topics in Systems and Information Engineering
+SYS 2502 - Special Topics in Systems and Information Engineering
+SYS 2620 - Engineered Systems Public Policy
+SYS 3001 - The Art and Science of Systems Modeling
+SYS 3021 - Deterministic Decision Models
+PLAC 2500 - Topical Offerings in Planning
+PLAC 3500 - Topical Offerings in Planning
+PLAC 4010 - Neighborhood Planning Studio
+PLAC 4500 - Topical Offerings in Planning
+PLAC 4993 - Applied Independent Study
+PLAN 1010 - Introduction to Urban and Environmental Planning
+PLAN 2020 - Planning Design
+PLAN 2030 - Neighborhoods, Community, & Regions
+PLAN 2110 - Digital Visualization for Planners
+PLAN 2111 - GIS for Planners
+PLAN 2500 - Special Topics in Planning
+PLAN 3011 - Race and the American City
+PLAN 3020 - Planning in Government
+PLAN 3030 - Neighborhoods, Community and Regions
+PLAN 3040 - Metropolis
+PLAN 3050 - Planning Methods
+PLAN 3060 - Law, Land and the Environment
+PLAN 3070 - Global Political Economy
+PLAN 3122 - Urban Analytics
+PLAN 3454 - Introduction to the Real Estate Development Process
+PLAN 3500 - Special Topics in Planning
+PLAN 3810 - Climate Justice in Cities
+PLAN 3811 - Gender & Built Environment
